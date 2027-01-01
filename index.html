@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- remix icon link -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <!-- style sheet link -->
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <!-- responsive design file link -->
+    <link rel="stylesheet" href="./CSS/responsive.css">
+    <title>My Daily Task Application</title>
+  </head>
+  <body>
+
+    <header>
+      <div class="logo">
+        <h1>My Daily Tasks</h1>
+        <span>Organize your day</span>
+      </div>
+    </header>
+
+    <main>
+      <!-- form for taking input from user -->
+      <form>
+        <div class="user-input-div">
+
+          <!-- task title input -->
+          <div class="label-input">
+            <label for="task-title">Task Title</label>
+            <input
+              type="text"
+              name="task-title"
+              id="task-title"
+              placeholder="What needs to get done?"
+              required
+            />
+          </div>
+
+          <!-- due date input -->
+          <div class="label-input">
+            <label for="due-date">Due Date</label>
+            <input type="date" name="due-date" id="due-date" required />
+          </div>
+
+          <!-- priority input -->
+          <div class="label-input">
+            <label for="priority">Priority</label>
+            <select name="priority" id="priority">
+              <option value="low" selected>Low</option>
+              <option value="medium">Medium</option>
+              <option value="high">High</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- submit button -->
+        <div class="submit-btn">
+          <button type="submit">
+            <i class="ri-add-large-line"></i> Add Task
+          </button>
+        </div>
+      </form>
+
+      <!-- filter tasks -->
+      <div class="filter-section">
+        <div class="filter-btn active-filter">
+          <i class="ri-list-check-3"></i> All
+        </div>
+        <div class="filter-btn">
+          <i class="ri-calendar-schedule-line"></i> <span>Active</span>
+        </div>
+        <div class="filter-btn">
+          <i class="ri-calendar-check-line"></i> <span>Completed</span>
+        </div>
+      </div>
+
+      <!-- show tasks section -->
+      <section class="task-show-section">
+        <h2>Your Tasks</h2>
+        <ul class="show-tasks">
+
+          <!-- task1 -->
+          <li class="task">
+            <!-- left side of task -->
+            <div class="task-left">
+              <input type="checkbox" checked/>
+              <!-- task title -->
+              <p class="task-title completed-task">Learn HTML</p>
+            </div>
+            <!-- right side of task -->
+            <div class="task-right">
+              <div class="task-info">
+                <span class="priority low-priority">Low</span>
+                <div>
+                  <span class="due-date"
+                    ><i class="ri-calendar-line"></i> Jan 2, 2027
+                  </span>
+                </div>
+              </div>
+
+              <!-- task edit -->
+              <div class="task-btns">
+                <button type="button" class="edit-btn">
+                  <i class="ri-pencil-fill"></i> <span>Edit</span>
+                </button>
+                <button type="button" class="delete-btn">
+                  <i class="ri-delete-bin-6-line"></i> <span>Delete</span>
+                </button>
+              </div>
+            </div>
+          </li>
+          <!-- task2 -->
+          <li class="task">
+            <!-- left side of task -->
+            <div class="task-left">
+              <input type="checkbox" />
+              <!-- task title -->
+              <span class="task-title">Learn CSS</span>
+            </div>
+            <!-- right side of task -->
+            <div class="task-right">
+              <div class="task-info">
+                <span class="priority medium-priority">Medium</span>
+                <div>
+                  <span class="due-date"
+                    ><i class="ri-calendar-line"></i> Jan 4, 2027
+                  </span>
+                </div>
+              </div>
+              <!-- task edit -->
+              <div class="task-btns">
+                <button type="button" class="edit-btn">
+                  <i class="ri-pencil-fill"></i> <span>Edit</span>
+                </button>
+                <button type="button" class="delete-btn">
+                  <i class="ri-delete-bin-6-line"></i> <span>Delete</span>
+                </button>
+              </div>
+            </div>
+          </li>
+          <!-- task3 -->
+          <li class="task">
+            <!-- left side of task -->
+            <div class="task-left">
+              <input type="checkbox" />
+              <!-- task title -->
+              <span class="task-title">Learn javaScript</span>
+            </div>
+            <!-- right side of task -->
+            <div class="task-right">
+              <div class="task-info">
+                <span class="priority high-priority">High</span>
+                <div>
+                  <span class="due-date"
+                    ><i class="ri-calendar-line"></i> Jan 14, 2027
+                  </span>
+                </div>
+              </div>
+              <!-- task edit -->
+              <div class="task-btns">
+                <button type="button" class="edit-btn">
+                  <i class="ri-pencil-fill"></i> <span>Edit</span>
+                </button>
+                <button type="button" class="delete-btn">
+                  <i class="ri-delete-bin-6-line"></i> <span>Delete</span>
+                </button>
+              </div>
+            </div>
+          </li>
+          <!-- task4 -->
+          <li class="task">
+            <!-- left side of task -->
+            <div class="task-left">
+              <input type="checkbox" />
+              <!-- task title -->
+              <span class="task-title">Learn React</span>
+            </div>
+            <!-- right side of task -->
+            <div class="task-right">
+              <div class="task-info">
+                <span class="priority medium-priority">Medium</span>
+                <div>
+                  <span class="due-date"
+                    ><i class="ri-calendar-line"></i> Jan 20, 2027
+                  </span>
+                </div>
+              </div>
+              <!-- task edit -->
+              <div class="task-btns">
+                <button type="button" class="edit-btn">
+                  <i class="ri-pencil-fill"></i> <span>Edit</span>
+                </button>
+                <button type="button" class="delete-btn">
+                  <i class="ri-delete-bin-6-line"></i> <span>Delete</span>
+                </button>
+              </div>
+            </div>
+          </li>
+          <!-- task5 -->
+          <li class="task">
+            <!-- left side of task -->
+            <div class="task-left">
+              <input type="checkbox" />
+              <!-- task title -->
+              <span class="task-title">Learn TypeScript</span>
+            </div>
+            <!-- right side of task -->
+            <div class="task-right">
+              <div class="task-info">
+                <span class="priority high-priority">High</span>
+                <div>
+                  <span class="due-date"
+                    ><i class="ri-calendar-line"></i> Jan 30, 2027
+                  </span>
+                </div>
+              </div>
+              <!-- task edit -->
+              <div class="task-btns">
+                <button type="button" class="edit-btn">
+                  <i class="ri-pencil-fill"></i> <span>Edit</span>
+                </button>
+                <button type="button" class="delete-btn">
+                  <i class="ri-delete-bin-6-line"></i> <span>Delete</span>
+                </button>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

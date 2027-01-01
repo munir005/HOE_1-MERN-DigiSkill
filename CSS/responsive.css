@@ -1,0 +1,46 @@
+@media (max-width: 650px) {
+    .task {
+        flex-direction: column;
+        gap: .5rem;
+        align-items: start;
+    }
+    .task-right {
+        width: 100%;
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 550px) {
+    .user-input-div {
+        flex-direction: column;
+    }
+    .filter-btn {
+        font-size: 1rem;
+        padding: .3rem .6rem;
+        border-radius: .6rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .task-show-section {
+        margin: .6rem;
+        padding: .6rem;
+    }
+
+    .filter-btn {
+        font-size: .8rem;
+    }
+
+    .edit-btn span,
+    .delete-btn span {
+        display: none;
+    }
+    .task {
+        padding: .9rem .8rem;
+    }
+
+    .priority,
+    .due-date {
+        font-size: .8rem;
+    }
+}

@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+li {
+    list-style: none;
+}
+
+body {
+    background-color: #F0F0FD;
+}
+
+/* Header & Logo Styling */
+header {
+    padding: 1rem;
+}
+
+header .logo {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.logo span {
+    color: #25207D;
+}
+
+/* Task Input Form */
+form {
+    margin: 1rem;
+    padding: 1rem;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px #b5b0b0b0;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.user-input-div {
+    display: flex;
+    gap: 1rem;
+}
+
+.label-input {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.label-input label {
+    font-size: 1.2rem;
+    color: #25207D;
+}
+
+.label-input input,
+#priority {
+    padding: 3px;
+    border-radius: 3px;
+    border: 1px solid black;
+    font-size: .9rem;
+}
+
+/* Form Submit Button */
+.submit-btn button {
+    padding: .6rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #151B4B;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Task Filter section & Buttons */
+.filter-section {
+    display: flex;
+    padding: 1rem;
+    gap: 10px;
+}
+
+.filter-btn {
+    font-size: 1.1rem;
+    font-weight: 500;
+    padding: .5rem 1rem;
+    border: 1px solid #000000;
+    border-radius: .8rem;
+    cursor: pointer;
+}
+
+.filter-btn i {
+    font-size: 1rem;
+}
+
+/* Active button style */
+.active-filter {
+    background-color: #151B4B;
+    color: #fff !important;
+    border: none !important;
+}
+
+/* Task List Container */
+.task-show-section {
+    background-color: #fff;
+    box-shadow: 0px 0px 10px #b5b0b0b0;
+    border-radius: 7px;
+    margin: 1rem;
+    padding: 1rem;
+}
+
+.task-show-section h2 {
+    font-weight: 700;
+    color: #151B4B;
+}
+
+.show-tasks {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Single Task Item Layout */
+.task {
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid black;
+}
+
+.task-left,
+.task-right,
+.task-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-right {
+    gap: 1rem;
+}
+
+input[type="checkbox"] {
+    cursor: pointer;
+}
+
+.task-title {
+    font-weight: 600;
+}
+
+/* Completed Task State */
+.completed-task {
+    text-decoration: line-through;
+    color: #7f7b7b;
+}
+
+/* Task Priority Badges */
+.priority {
+    padding: 3px 10px;
+    border-radius: 10px;
+}
+
+/* Lew Priority */
+.low-priority {
+    background-color: #D3F0E2;
+    color: #04602C;
+}
+
+/* Medium Priority */
+.medium-priority {
+    background-color: #FEE7C7;
+    color: #EE5609;
+}
+
+/* High Priority */
+.high-priority {
+    background-color: #FECCD6;
+    color: #ff002f;
+}
+
+/* Edit & Delete Action Buttons */
+.edit-btn,
+.delete-btn {
+    border-radius: 6px;
+    padding: 5px 10px;
+    font-size: .9rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.edit-btn {
+    color: #25207D;
+    border: 1px solid #3c397eac;
+}
+
+.delete-btn {
+    color: red;
+    border: none;
+    background-color: #ffbfbfbc;
+}
